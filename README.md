@@ -6,8 +6,8 @@
 
 <div id="quote">
 <p align="center" style="font-style: italic;">
-  <i>“The years teach much which the days never know.”</i><br/>
-  — Ralph Waldo Emerson
+  <i>“The cause is hidden. The effect is visible to all.”</i><br/>
+  — Ovid
 </p>
 </div>
 
