@@ -6,8 +6,8 @@
 
 <div id="quote">
 <p align="center" style="font-style: italic;">
-  <i>“The world makes way for the man who knows where he is going.”</i><br/>
-  — Ralph Waldo Emerson
+  <i>“Walking with a friend in the dark is better than walking alone in the light.”</i><br/>
+  — Helen Keller
 </p>
 </div>
 
