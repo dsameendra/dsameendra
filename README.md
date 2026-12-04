@@ -6,8 +6,8 @@
 
 <div id="quote">
 <p align="center" style="font-style: italic;">
-  <i>“Think big thoughts but relish small pleasures.”</i><br/>
-  — H. Jackson Brown Jr.
+  <i>“If only wed stop trying to be happy wed have a pretty good time.”</i><br/>
+  — Edith Wharton
 </p>
 </div>
 
