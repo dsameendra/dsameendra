@@ -6,8 +6,8 @@
 
 <div id="quote">
 <p align="center" style="font-style: italic;">
-  <i>“Walking with a friend in the dark is better than walking alone in the light.”</i><br/>
-  — Helen Keller
+  <i>“Think big thoughts but relish small pleasures.”</i><br/>
+  — H. Jackson Brown Jr.
 </p>
 </div>
 
