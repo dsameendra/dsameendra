@@ -6,8 +6,8 @@
 
 <div id="quote">
 <p align="center" style="font-style: italic;">
-  <i>“If only wed stop trying to be happy wed have a pretty good time.”</i><br/>
-  — Edith Wharton
+  <i>“Belief consists in accepting the affirmations of the soul; Unbelief, in denying them.”</i><br/>
+  — Ralph Waldo Emerson
 </p>
 </div>
 
