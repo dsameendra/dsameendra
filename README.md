@@ -6,8 +6,8 @@
 
 <div id="quote">
 <p align="center" style="font-style: italic;">
-  <i>“A brand for a company is like a reputation for a person. You earn reputation by trying to do hard things well.”</i><br/>
-  — Jeff Bezos
+  <i>“As a technology, the book is like a hammer. That is to say, it is perfect: a tool ideally suited to its task. Hammers can be tweaked and varied but will never go obsolete. Even when builders pound nails by the thousand with pneumatic nail guns, every household needs a hammer.”</i><br/>
+  — James Gleick
 </p>
 </div>
 
