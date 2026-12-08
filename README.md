@@ -6,8 +6,8 @@
 
 <div id="quote">
 <p align="center" style="font-style: italic;">
-  <i>“Friendship multiplies the good of life and divides the evil.”</i><br/>
-  — Baltasar Gracián
+  <i>“The best thing in every noble dream is the dreamer...”</i><br/>
+  — Moncure D. Conway
 </p>
 </div>
 
