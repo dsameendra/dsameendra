@@ -6,8 +6,8 @@
 
 <div id="quote">
 <p align="center" style="font-style: italic;">
-  <i>“The best thing in every noble dream is the dreamer...”</i><br/>
-  — Moncure D. Conway
+  <i>“The fall of dropping water wears away the Stone.”</i><br/>
+  — Lucretius
 </p>
 </div>
 
