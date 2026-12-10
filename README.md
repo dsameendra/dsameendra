@@ -6,8 +6,8 @@
 
 <div id="quote">
 <p align="center" style="font-style: italic;">
-  <i>“Keep yourself to the sunshine and you cannot see the shadow.”</i><br/>
-  — Helen Keller
+  <i>“I believe that a simple and unassuming manner of life is best for everyone, best both for the body and the mind.”</i><br/>
+  — Albert Einstein
 </p>
 </div>
 
