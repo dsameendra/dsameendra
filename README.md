@@ -6,8 +6,8 @@
 
 <div id="quote">
 <p align="center" style="font-style: italic;">
-  <i>“I believe that a simple and unassuming manner of life is best for everyone, best both for the body and the mind.”</i><br/>
-  — Albert Einstein
+  <i>“Knowledge has three degrees: opinion, science, illumination. The means or instrument of the first is sense; of the second, dialectic; of the third, intuition.”</i><br/>
+  — Plotinus
 </p>
 </div>
 
