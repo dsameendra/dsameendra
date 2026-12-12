@@ -6,8 +6,8 @@
 
 <div id="quote">
 <p align="center" style="font-style: italic;">
-  <i>“Let your hook always be cast; in the pool where you least expect it, there will be a fish.”</i><br/>
-  — Ovid
+  <i>“Where there is love there is life.”</i><br/>
+  — Mahatma Gandhi
 </p>
 </div>
 
