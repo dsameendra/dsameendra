@@ -6,8 +6,8 @@
 
 <div id="quote">
 <p align="center" style="font-style: italic;">
-  <i>“Knowledge has three degrees: opinion, science, illumination. The means or instrument of the first is sense; of the second, dialectic; of the third, intuition.”</i><br/>
-  — Plotinus
+  <i>“Let your hook always be cast; in the pool where you least expect it, there will be a fish.”</i><br/>
+  — Ovid
 </p>
 </div>
 
