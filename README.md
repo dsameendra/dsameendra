@@ -6,8 +6,8 @@
 
 <div id="quote">
 <p align="center" style="font-style: italic;">
-  <i>“Where there is love there is life.”</i><br/>
-  — Mahatma Gandhi
+  <i>“It is far better to be alone, than to be in bad company.”</i><br/>
+  — George Washington
 </p>
 </div>
 
