@@ -6,8 +6,8 @@
 
 <div id="quote">
 <p align="center" style="font-style: italic;">
-  <i>“It is far better to be alone, than to be in bad company.”</i><br/>
-  — George Washington
+  <i>“It's supposed to be automatic, but actually you have to push this button.”</i><br/>
+  — John Brunner
 </p>
 </div>
 
