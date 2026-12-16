@@ -6,8 +6,8 @@
 
 <div id="quote">
 <p align="center" style="font-style: italic;">
-  <i>“A good plan violently executed now is better than a perfect plan executed next week.”</i><br/>
-  — George S. Patton
+  <i>“Lose an hour in the morning, and you will spend all day looking for it.”</i><br/>
+  — Richard Whately
 </p>
 </div>
 
