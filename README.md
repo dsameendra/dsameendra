@@ -6,8 +6,8 @@
 
 <div id="quote">
 <p align="center" style="font-style: italic;">
-  <i>“If you find yourself in a hole, the first thing to do is stop digging.”</i><br/>
-  — Will Rogers
+  <i>“A good plan violently executed now is better than a perfect plan executed next week.”</i><br/>
+  — George S. Patton
 </p>
 </div>
 
