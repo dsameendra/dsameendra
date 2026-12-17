@@ -6,8 +6,8 @@
 
 <div id="quote">
 <p align="center" style="font-style: italic;">
-  <i>“Wisdom is the right use of knowledge. To know is not to be wise. Many men know a great deal and are all the greater fools for it. There is no fool so great a fool as a knowing fool. But to know how to use knowledge is to have wisdom.”</i><br/>
-  — Charles Spurgeon
+  <i>“These days people seek knowledge, not wisdom. Knowledge is of the past; wisdom is of the future.”</i><br/>
+  — Vernon Cooper
 </p>
 </div>
 
