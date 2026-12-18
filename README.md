@@ -6,8 +6,8 @@
 
 <div id="quote">
 <p align="center" style="font-style: italic;">
-  <i>“If the single man plant himself indomitably on his instincts, and there abide, the huge world will come round to him.”</i><br/>
-  — Ralph Waldo Emerson
+  <i>“Forgiveness is that subtle thread that binds both love and friendship. Without forgiveness, you may not even have a child one day.”</i><br/>
+  — George Foreman
 </p>
 </div>
 
