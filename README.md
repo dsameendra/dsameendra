@@ -6,8 +6,8 @@
 
 <div id="quote">
 <p align="center" style="font-style: italic;">
-  <i>“Forgiveness is that subtle thread that binds both love and friendship. Without forgiveness, you may not even have a child one day.”</i><br/>
-  — George Foreman
+  <i>“He who wishes to secure the good of others, has already secured his own.”</i><br/>
+  — Confucius
 </p>
 </div>
 
