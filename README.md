@@ -6,8 +6,8 @@
 
 <div id="quote">
 <p align="center" style="font-style: italic;">
-  <i>“Wisdom has never made a bigot, but learning has.”</i><br/>
-  — Josh Billings
+  <i>“There are people who have money and people who are rich.”</i><br/>
+  — Coco Chanel
 </p>
 </div>
 
