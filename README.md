@@ -6,8 +6,8 @@
 
 <div id="quote">
 <p align="center" style="font-style: italic;">
-  <i>“All I can say about life is, Oh God, enjoy it!”</i><br/>
-  — Bob Newhart
+  <i>“Should a seeker not find a companion who is better or equal, let them resolutely pursue a solitary course.”</i><br/>
+  — The Buddha
 </p>
 </div>
 
