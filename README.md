@@ -6,8 +6,8 @@
 
 <div id="quote">
 <p align="center" style="font-style: italic;">
-  <i>“Should a seeker not find a companion who is better or equal, let them resolutely pursue a solitary course.”</i><br/>
-  — The Buddha
+  <i>“Life's challenges are not supposed to paralyze you, they're supposed to help you discover who you are.”</i><br/>
+  — Bernice Reagon
 </p>
 </div>
 
