@@ -6,8 +6,8 @@
 
 <div id="quote">
 <p align="center" style="font-style: italic;">
-  <i>“Life's challenges are not supposed to paralyze you, they're supposed to help you discover who you are.”</i><br/>
-  — Bernice Reagon
+  <i>“I'm selfish, impatient and a little insecure. I make mistakes, I am out of control and at times hard to handle. But if you can't handle me at my worst, then you sure as hell don't deserve me at my best.”</i><br/>
+  — Marilyn Monroe
 </p>
 </div>
 
