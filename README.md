@@ -6,8 +6,8 @@
 
 <div id="quote">
 <p align="center" style="font-style: italic;">
-  <i>“There are people who have money and people who are rich.”</i><br/>
-  — Coco Chanel
+  <i>“All I can say about life is, Oh God, enjoy it!”</i><br/>
+  — Bob Newhart
 </p>
 </div>
 
