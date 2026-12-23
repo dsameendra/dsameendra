@@ -6,8 +6,8 @@
 
 <div id="quote">
 <p align="center" style="font-style: italic;">
-  <i>“By failing to prepare, you are preparing to fail.”</i><br/>
-  — Benjamin Franklin
+  <i>“If you have one true friend, you have more than your share.”</i><br/>
+  — Thomas Fuller
 </p>
 </div>
 
