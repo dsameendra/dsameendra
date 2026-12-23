@@ -6,8 +6,8 @@
 
 <div id="quote">
 <p align="center" style="font-style: italic;">
-  <i>“If you have one true friend, you have more than your share.”</i><br/>
-  — Thomas Fuller
+  <i>“If you were to offer a thirsty man all wisdom, you would not please him more than if you gave him a drink.”</i><br/>
+  — Sophocles
 </p>
 </div>
 
