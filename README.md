@@ -6,8 +6,8 @@
 
 <div id="quote">
 <p align="center" style="font-style: italic;">
-  <i>“If you were to offer a thirsty man all wisdom, you would not please him more than if you gave him a drink.”</i><br/>
-  — Sophocles
+  <i>“Always tell the truth. That way, you don't have to remember what you said.”</i><br/>
+  — Mark Twain
 </p>
 </div>
 
