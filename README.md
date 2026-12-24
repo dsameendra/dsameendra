@@ -6,8 +6,8 @@
 
 <div id="quote">
 <p align="center" style="font-style: italic;">
-  <i>“Always tell the truth. That way, you don't have to remember what you said.”</i><br/>
-  — Mark Twain
+  <i>“Commitment is an act, not a word.”</i><br/>
+  — Jean-Paul Sartre
 </p>
 </div>
 
