@@ -6,8 +6,8 @@
 
 <div id="quote">
 <p align="center" style="font-style: italic;">
-  <i>“Commitment is an act, not a word.”</i><br/>
-  — Jean-Paul Sartre
+  <i>“It is impossible to love and to be wise.”</i><br/>
+  — Francis Bacon
 </p>
 </div>
 
