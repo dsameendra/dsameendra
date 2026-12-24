@@ -6,8 +6,8 @@
 
 <div id="quote">
 <p align="center" style="font-style: italic;">
-  <i>“It is impossible to love and to be wise.”</i><br/>
-  — Francis Bacon
+  <i>“Attitude is a little thing that makes a big difference.”</i><br/>
+  — Winston Churchill
 </p>
 </div>
 
