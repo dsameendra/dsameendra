@@ -6,8 +6,8 @@
 
 <div id="quote">
 <p align="center" style="font-style: italic;">
-  <i>“I am like a falling star who has finally found her place next to another in a lovely constellation, where we will sparkle in the heavens forever.”</i><br/>
-  — Amy Tan
+  <i>“Time is the wisest counsellor of all.”</i><br/>
+  — Pericles
 </p>
 </div>
 
