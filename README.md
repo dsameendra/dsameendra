@@ -6,8 +6,8 @@
 
 <div id="quote">
 <p align="center" style="font-style: italic;">
-  <i>“Attitude is a little thing that makes a big difference.”</i><br/>
-  — Winston Churchill
+  <i>“I am like a falling star who has finally found her place next to another in a lovely constellation, where we will sparkle in the heavens forever.”</i><br/>
+  — Amy Tan
 </p>
 </div>
 
