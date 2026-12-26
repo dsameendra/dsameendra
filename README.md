@@ -6,8 +6,8 @@
 
 <div id="quote">
 <p align="center" style="font-style: italic;">
-  <i>“From error to error one discovers the entire truth.”</i><br/>
-  — Sigmund Freud
+  <i>“Step with care and great tact and remember that Life's a Great Balancing Act.”</i><br/>
+  — Dr. Seuss
 </p>
 </div>
 
