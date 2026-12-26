@@ -6,8 +6,8 @@
 
 <div id="quote">
 <p align="center" style="font-style: italic;">
-  <i>“I owe my solitude to other people.”</i><br/>
-  — Alan Watts
+  <i>“From error to error one discovers the entire truth.”</i><br/>
+  — Sigmund Freud
 </p>
 </div>
 
