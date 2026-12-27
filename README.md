@@ -6,7 +6,7 @@
 
 <div id="quote">
 <p align="center" style="font-style: italic;">
-  <i>“When you are content to be simply yourself and don't compare or compete, everybody will respect you.”</i><br/>
+  <i>“He who knows himself is enlightened.”</i><br/>
   — Laozi
 </p>
 </div>
