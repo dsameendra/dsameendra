@@ -6,8 +6,8 @@
 
 <div id="quote">
 <p align="center" style="font-style: italic;">
-  <i>“Step with care and great tact and remember that Life's a Great Balancing Act.”</i><br/>
-  — Dr. Seuss
+  <i>“Set your goals high, and don't stop till you get there.”</i><br/>
+  — Bo Jackson
 </p>
 </div>
 
