@@ -6,8 +6,8 @@
 
 <div id="quote">
 <p align="center" style="font-style: italic;">
-  <i>“Set your goals high, and don't stop till you get there.”</i><br/>
-  — Bo Jackson
+  <i>“When you are content to be simply yourself and don't compare or compete, everybody will respect you.”</i><br/>
+  — Laozi
 </p>
 </div>
 
