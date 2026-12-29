@@ -6,8 +6,8 @@
 
 <div id="quote">
 <p align="center" style="font-style: italic;">
-  <i>“Whatever you do in life, surround yourself with smart people who'll argue with you.”</i><br/>
-  — John Wooden
+  <i>“Never tell people how to do things. Tell them what to do and they will surprise you with their ingenuity.”</i><br/>
+  — George S. Patton
 </p>
 </div>
 
