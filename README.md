@@ -6,8 +6,8 @@
 
 <div id="quote">
 <p align="center" style="font-style: italic;">
-  <i>“Let us sacrifice our today so that our children can have a better tomorrow.”</i><br/>
-  — A. P. J. Abdul Kalam
+  <i>“Adopt the pace of nature: her secret is patience.”</i><br/>
+  — Ralph Waldo Emerson
 </p>
 </div>
 
