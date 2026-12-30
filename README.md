@@ -6,7 +6,7 @@
 
 <div id="quote">
 <p align="center" style="font-style: italic;">
-  <i>“Adopt the pace of nature: her secret is patience.”</i><br/>
+  <i>“Everything in the universe goes by indirection. There are no straight lines.”</i><br/>
   — Ralph Waldo Emerson
 </p>
 </div>
