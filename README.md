@@ -6,8 +6,8 @@
 
 <div id="quote">
 <p align="center" style="font-style: italic;">
-  <i>“Parents can only give good advice or put them on the right paths, but the final forming of a person's character lies in their own hands.”</i><br/>
-  — Anne Frank
+  <i>“Knowledge rests not upon truth alone, but upon error also.”</i><br/>
+  — Carl Jung
 </p>
 </div>
 
