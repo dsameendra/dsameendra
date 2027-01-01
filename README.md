@@ -6,8 +6,8 @@
 
 <div id="quote">
 <p align="center" style="font-style: italic;">
-  <i>“Always keep an open mind and a compassionate heart.”</i><br/>
-  — Phil Jackson
+  <i>“All things must come to the soul from its roots, from where it is planted.”</i><br/>
+  — Teresa of Ávila
 </p>
 </div>
 
