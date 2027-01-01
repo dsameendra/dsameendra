@@ -6,8 +6,8 @@
 
 <div id="quote">
 <p align="center" style="font-style: italic;">
-  <i>“Knowledge rests not upon truth alone, but upon error also.”</i><br/>
-  — Carl Jung
+  <i>“We choose our joys and sorrows long before we experience them.”</i><br/>
+  — Kahlil Gibran
 </p>
 </div>
 
