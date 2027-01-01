@@ -6,8 +6,8 @@
 
 <div id="quote">
 <p align="center" style="font-style: italic;">
-  <i>“We choose our joys and sorrows long before we experience them.”</i><br/>
-  — Kahlil Gibran
+  <i>“Always keep an open mind and a compassionate heart.”</i><br/>
+  — Phil Jackson
 </p>
 </div>
 
