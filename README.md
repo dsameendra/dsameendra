@@ -6,8 +6,8 @@
 
 <div id="quote">
 <p align="center" style="font-style: italic;">
-  <i>“Be courteous to all, but intimate with few, and let those few be well tried before you give them your confidence.”</i><br/>
-  — George Washington
+  <i>“One man practicing sportsmanship is far better than a hundred teaching it.”</i><br/>
+  — Knute Rockne
 </p>
 </div>
 
