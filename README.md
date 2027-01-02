@@ -6,8 +6,8 @@
 
 <div id="quote">
 <p align="center" style="font-style: italic;">
-  <i>“All things must come to the soul from its roots, from where it is planted.”</i><br/>
-  — Teresa of Ávila
+  <i>“Be courteous to all, but intimate with few, and let those few be well tried before you give them your confidence.”</i><br/>
+  — George Washington
 </p>
 </div>
 
